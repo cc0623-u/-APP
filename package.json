@@ -1,0 +1,18 @@
+{
+    "id": "ticiqwean-lin",
+    "name": "提词器，文案滚动，歌词滚动，录音提词",
+    "displayName": "提词器，文案滚动，歌词滚动，录音提词",
+    "version": "1.0.1",
+    "description": "提词器，文案滚动，歌词滚动",
+    "keywords": [
+        "提词器",
+        "录音",
+        "文案"
+    ],
+    "dcloudext": {
+        "category": [
+            "前端组件",
+            "通用组件"
+        ]
+    }
+}
